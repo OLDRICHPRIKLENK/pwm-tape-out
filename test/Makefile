@@ -6,7 +6,12 @@ SIM ?= icarus
 FST ?= -fst # Use more efficient FST format
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(PWD)/../src
-PROJECT_SOURCES = project.v
+PROJECT_SOURCES = tt_um_pwm.v \
+                  address_counter.v \
+                  button_ctrl.v \
+                  lut_rom.v \
+                  pwm_core.v \
+                  scaler.v
 
 ifneq ($(GATES),yes)
 
