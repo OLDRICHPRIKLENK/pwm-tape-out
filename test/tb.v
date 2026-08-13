@@ -46,4 +46,10 @@ module tb ();
       .rst_n  (rst_n)     // not reset
   );
 
+  `ifndef GL_TEST
+  initial begin
+    force user_project.current_speed_prescaler = 24'd8;
+  end
+  `endif
+
 endmodule
